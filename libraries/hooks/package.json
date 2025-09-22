@@ -1,0 +1,14 @@
+{
+  "name": "@my-project/hooks",
+  "version": "1.0.0",
+  "description": "Shared React hooks library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@my-project/libs": "workspace:*"
+  },
+  "devDependencies": {"@types/react":"^18.0.0"}
+}

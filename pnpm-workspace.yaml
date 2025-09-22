@@ -1,0 +1,5 @@
+packages:
+  # 匹配 apps 目录下的所有文件夹 (如 web app, mobile app)
+  - 'apps/*'
+  # 匹配 packages 目录下的所有文件夹 (如共享的组件库、工具函数等)
+  - 'libraries/*'
